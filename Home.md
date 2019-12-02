@@ -24,6 +24,7 @@
 * Klasse E PA HF
 * 2,2km Band
 * Project Novis
+  * RADIUS
 * LORA
 * QSL Karte
 * Satanlage (SatNOGS)
