@@ -16,5 +16,10 @@ Projekte:
    * Plutosdr Software
 * RFLego
    * Mixer
+   * Oszillator
    * 
 * Klasse E PA
+
+* Satanlage
+   * Neue Filter 
+   * Yagis verwenden
